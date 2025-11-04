@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sweet alert | Success </title>
+  <!--font Google-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <style>
+    body{
+       font-family: "Henny Penny", system-ui; 
+    }
+  </style>
+ </head>
+ <body>
+  <!--sweet alert -->
+   <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+  <script>
+    swal({
+    closeOnClickOutside: false,
+    title: "Success",
+    text: "Restoration completed successfully",
+    icon: "success",
+    buttons: {
+      confirm: {
+        text: "Confirm",
+        value: true,
+        visible: true,
+        closeModal: true
+      }
+    }
+  });
+  </script>
+
+</body>
+</html>
